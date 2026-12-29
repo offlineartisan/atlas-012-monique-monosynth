@@ -1,10 +1,16 @@
 # atlas-012-monique-monosynth
 
-Monique monophonic morphing synthesizer
+**Morph bass** · Morph between pulse, saw and sub bass patches.
+
+![Atlas 012 Morph bass CLAP editor with Pulse, Saw, Sub and Glide controls](docs/screenshot.png)
+
+[More in Bass and leads](https://github.com/offlineartisan/gedk-atlas#bass-and-leads) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [surge-synthesizer/monique-monosynth](https://github.com/surge-synthesizer/monique-monosynth) (MIT / GPL-3.0 (dual)) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Monique monophonic morphing synthesizer
 
 ## Download (Linux & macOS CLAP)
 
